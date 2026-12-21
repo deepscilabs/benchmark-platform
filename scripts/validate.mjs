@@ -20,7 +20,7 @@ export function validateRecord(record) {
   if (!e || typeof e.path !== 'string' || !e.path || path.isAbsolute(e.path) || e.path.split(/[\\/]/).includes('..')) issues.push(`invalid evidence path #${i}`);
   if (!digest.test(e?.sha256 ?? '')) issues.push(`invalid sha256 #${i}`);
  }
- if (record.status === 'approved' && (!record.approved_by || !/^\\d{4}-\\d{2}-\\d{2}T/.test(record.approved_at ?? ''))) issues.push('approval attribution missing');
+ if (record.status === 'approved' && (!record.approved_by || !/^\d{4}-\d{2}-\d{2}T/.test(record.approved_at ?? ''))) issues.push('approval attribution missing');
  return issues;
 }
 export async function inspectManifest(filename) {
