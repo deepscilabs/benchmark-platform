@@ -1,0 +1,5 @@
+# Evidence-first publication policy
+A result may be published only if its experimental files exist, pass SHA-256 verification, and the manifest has a reviewer and approval timestamp. An approved manifest is necessary but not a sufficient guarantee of validity: require a human review of the protocol, raw data, result calculations, claims, limits, and legal rights.
+Do not turn every benchmark combination into an indexable URL. Publish only pages with distinct evidence and a distinct user need. No auto-generated statistics, invented reviewers, invented test executions, or fictional prices.
+Drafts, thin pages, empty topic hubs, and candidate experiments remain noindex and absent from XML sitemaps. Benchmark corpus import and production deployment are separate gates.
+Production homepage must remain byte-identical to current live release until specifically authorized. All deployment credentials belong in managed secrets, never this repository. Do not configure cloud deployments before measuring quotas, checking free plan usage, and confirming rollback.
